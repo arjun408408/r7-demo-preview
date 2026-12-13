@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <!--
+    If you are serving your web app in a path other than the root, change the
+    href value below to reflect the base path you are serving from.
+
+    The path provided below has to start and end with a slash "/" in order for
+    the path to work correctly.
+
+    For more details:
+    * https://developer.mozilla.org/en-US/docs/Web/HTML/Element/base
+
+    This is a placeholder for base href that will be replaced by the value of
+    the `--base-href` argument provided to `flutter build`.
+  -->
+  <base href="/r7-demo-preview/">
+
+  <meta charset="UTF-8">
+  <meta content="IE=Edge" http-equiv="X-UA-Compatible">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+  <meta name="theme-color" content="#0A0E13">
+  <meta name="description" content="R7 E-SPORTS — Team Ruthless Free Fire drills, alarms and strategy playbook.">
+
+  <!-- Google Sign-In (web) -->
+  <meta name="google-signin-client_id" content="79003453772-cve08jdaneporb6su7tflh2jqah4d0h1.apps.googleusercontent.com">
+
+  <!-- iOS meta tags & icons -->
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black">
+  <meta name="apple-mobile-web-app-title" content="R7 E-SPORTS">
+  <link rel="apple-touch-icon" href="icons/Icon-192.png">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="favicon.png"/>
+
+  <title>R7 E-SPORTS</title>
+  <link rel="manifest" href="manifest.json">
+</head>
+<body style="background:#0A0E13;margin:0">
+  <div id="r7-loading" style="color:#fff;font-family:-apple-system,sans-serif;text-align:center;padding-top:40vh;font-weight:700">R7 E-SPORTS<br><span style="color:#9aa7b4;font-weight:400;font-size:14px">Loading…</span></div>
+  <script src="flutter_bootstrap.js" async></script>
+  <script>window.addEventListener('flutter-first-frame',function(){var e=document.getElementById('r7-loading');if(e)e.remove();});</script>
+</body>
+</html>
